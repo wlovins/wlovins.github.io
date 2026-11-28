@@ -820,6 +820,87 @@ section #title .credits.right {
   float: right;
 }
 
+.intro,
+.plugin-grid,
+.about-ai {
+  max-width: 650px;
+  margin: 0 0 34px;
+  padding: 0;
+}
+
+.intro h2,
+.about-ai h2 {
+  margin-bottom: 12px;
+  color: #e8e8e8;
+  font-size: 24px;
+}
+
+.plugin-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.plugin-card {
+  min-height: 230px;
+  box-sizing: border-box;
+  padding: 20px;
+  border: 1px solid #454545;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.025);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+}
+
+.plugin-card h3 {
+  margin: 6px 0 10px;
+  color: #f0f0f0;
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+.plugin-card p {
+  color: #c7c7c7;
+  font-size: 14px;
+}
+
+.plugin-label {
+  color: #ffcc00;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.plugin-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 14px;
+}
+
+.plugin-tags span {
+  border: 1px solid #5b5b5b;
+  border-radius: 999px;
+  padding: 3px 8px;
+  color: #bdbdbd;
+  font-size: 11px;
+}
+
+.about-ai {
+  border-top: 1px solid #454545;
+  padding-top: 24px;
+}
+
+@media print, screen and (max-width: 480px) {
+  .plugin-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .plugin-card {
+    min-height: 0;
+  }
+}
+
 @media print, screen and (max-width: 720px) {
   #title .credits {
     display: block;
