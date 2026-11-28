@@ -820,87 +820,6 @@ section #title .credits.right {
   float: right;
 }
 
-.intro,
-.plugin-grid,
-.about-ai {
-  max-width: 650px;
-  margin: 0 0 34px;
-  padding: 0;
-}
-
-.intro h2,
-.about-ai h2 {
-  margin-bottom: 12px;
-  color: #e8e8e8;
-  font-size: 24px;
-}
-
-.plugin-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-}
-
-.plugin-card {
-  min-height: 230px;
-  box-sizing: border-box;
-  padding: 20px;
-  border: 1px solid #454545;
-  border-radius: 6px;
-  background: rgba(255, 255, 255, 0.025);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
-}
-
-.plugin-card h3 {
-  margin: 6px 0 10px;
-  color: #f0f0f0;
-  font-size: 18px;
-  line-height: 1.2;
-}
-
-.plugin-card p {
-  color: #c7c7c7;
-  font-size: 14px;
-}
-
-.plugin-label {
-  color: #ffcc00;
-  font-size: 11px;
-  font-weight: bold;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.plugin-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-top: 14px;
-}
-
-.plugin-tags span {
-  border: 1px solid #5b5b5b;
-  border-radius: 999px;
-  padding: 3px 8px;
-  color: #bdbdbd;
-  font-size: 11px;
-}
-
-.about-ai {
-  border-top: 1px solid #454545;
-  padding-top: 24px;
-}
-
-@media print, screen and (max-width: 480px) {
-  .plugin-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .plugin-card {
-    min-height: 0;
-  }
-}
-
 @media print, screen and (max-width: 720px) {
   #title .credits {
     display: block;
@@ -928,5 +847,250 @@ section #title .credits.right {
 
   nav {
     display: none;
+  }
+}
+
+body {
+  padding: 54px 0 30px;
+  color: #c4d2ff;
+  font: 15px/1.65 Consolas, "Lucida Console", Monaco, monospace;
+  background: #070b18;
+}
+
+h1,
+h2,
+h3,
+p {
+  font-family: Consolas, "Lucida Console", Monaco, monospace !important;
+}
+
+h1,
+h2,
+h3 {
+  color: #55e8ff;
+}
+
+a {
+  color: #55e8ff;
+  text-decoration: underline;
+}
+
+a:hover,
+a:focus {
+  color: #fff27a;
+}
+
+.wrapper {
+  max-width: 900px;
+}
+
+#header {
+  position: static;
+  height: auto;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#header nav {
+  display: flex;
+  justify-content: space-between;
+  max-width: 900px;
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 10px 20px;
+  border-bottom: 1px solid #354d9a;
+  background: #101833;
+}
+
+#header nav a,
+.bbs-nav-status {
+  color: #55e8ff;
+  font: bold 13px/1.5 Consolas, "Lucida Console", Monaco, monospace;
+}
+
+section.bbs-shell {
+  max-width: none;
+  margin: 0;
+  padding: 28px 20px 34px;
+  border: 2px solid #354d9a;
+  background: #0b1021;
+  box-shadow: 0 0 24px rgba(63, 104, 255, 0.12);
+}
+
+section #title {
+  margin: 0 0 28px;
+  padding: 0 0 22px;
+  border-bottom: 1px dashed #354d9a;
+}
+
+.ansi-art {
+  overflow-x: auto;
+  margin: 0 auto 20px;
+  padding: 12px 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #55e8ff;
+  font: bold 12px/1.25 Consolas, "Lucida Console", Monaco, monospace;
+  text-align: center;
+  white-space: pre;
+}
+
+.ansi-art code {
+  margin: 0;
+  padding: 0;
+  color: inherit;
+}
+
+.ansi-cyan {
+  color: #55e8ff;
+}
+
+.ansi-amber {
+  color: #fff27a;
+}
+
+section #title h1 {
+  margin: 0 0 8px;
+  color: #fff27a;
+  font: bold 22px/1.4 Consolas, "Lucida Console", Monaco, monospace;
+  letter-spacing: 0.04em;
+}
+
+section #title .bbs-subtitle {
+  margin: 0 0 12px;
+  color: #c4d2ff;
+  font: 14px/1.5 Consolas, "Lucida Console", Monaco, monospace;
+}
+
+.bbs-system-line {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 18px;
+  color: #ff6ad5;
+  font-size: 11px;
+}
+
+.intro,
+.plugin-grid,
+.about-ai {
+  max-width: none;
+  margin: 0 0 24px;
+}
+
+.intro h2,
+.about-ai h2,
+.directory-heading {
+  margin: 0 0 10px;
+  color: #fff27a;
+  font: bold 15px/1.5 Consolas, "Lucida Console", Monaco, monospace;
+}
+
+.prompt {
+  color: #ff6ad5;
+}
+
+.intro p,
+.plugin-card p,
+.about-ai p {
+  color: #c4d2ff;
+  font: 13px/1.65 Consolas, "Lucida Console", Monaco, monospace;
+}
+
+.platform-warning {
+  margin: 0 0 26px;
+  padding: 12px 14px;
+  border: 2px solid #ff6a6a;
+  background: #21101d;
+  color: #ffd1d1;
+  font-size: 13px;
+}
+
+.platform-warning strong {
+  color: #ff8cbb;
+}
+
+.directory-heading {
+  margin-bottom: 12px;
+}
+
+.plugin-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.plugin-card {
+  min-height: 0;
+  padding: 16px;
+  border: 1px dashed #4772d9;
+  border-radius: 0;
+  background: #101833;
+  box-shadow: none;
+}
+
+.plugin-card h3 {
+  margin: 6px 0 10px;
+  color: #55e8ff;
+  font: bold 16px/1.4 Consolas, "Lucida Console", Monaco, monospace !important;
+}
+
+.plugin-label {
+  color: #ff6ad5;
+  font: bold 11px/1.5 Consolas, "Lucida Console", Monaco, monospace;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.plugin-tags {
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.plugin-tags span {
+  border: 1px solid #354d9a;
+  border-radius: 0;
+  padding: 2px 6px;
+  color: #fff27a;
+  font: 10px/1.5 Consolas, "Lucida Console", Monaco, monospace;
+}
+
+.about-ai {
+  margin-top: 26px;
+  padding-top: 18px;
+  border-top: 1px dashed #354d9a;
+}
+
+.bbs-footer {
+  padding-top: 12px;
+  border-top: 1px dashed #354d9a;
+  color: #fff27a;
+  font-size: 11px;
+  text-align: center;
+}
+
+@media print, screen and (max-width: 600px) {
+  #header nav {
+    display: flex;
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  section.bbs-shell {
+    padding: 20px 12px 24px;
+  }
+
+  .ansi-art {
+    font-size: 9px;
+  }
+
+  .plugin-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bbs-system-line {
+    gap: 4px 10px;
   }
 }

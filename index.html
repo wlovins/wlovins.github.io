@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="chrome=1">
     <title>Wlovins — Jira Data Center plugins</title>
-    <meta name="description" content="Jira Data Center plugins developed by wlovins with AI-assisted development.">
+    <meta name="description" content="AI-assisted Jira Data Center plugins from wlovins. These plugins are not compatible with Jira Cloud.">
     <link rel="stylesheet" href="stylesheets/styles.css">
     <link rel="stylesheet" href="stylesheets/github-dark.css">
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js"></script>
@@ -19,60 +19,73 @@
   </head>
   <body>
     <div id="header">
-      <nav>
-        <li class="fork"><a href="https://github.com/wlovins">View On GitHub</a></li>
+      <nav aria-label="Main navigation">
+        <span class="bbs-nav-status">[ WLOVINS BBS ]</span>
+        <a href="https://github.com/wlovins">[ GITHUB PROFILE ]</a>
       </nav>
     </div>
 
     <div class="wrapper">
-      <section>
+      <section class="bbs-shell">
         <div id="title">
-          <h1>Wlovins</h1>
-          <p>Jira Data Center plugins built with vibe coding and AI assistance</p>
-          <hr>
-          <span class="credits left">Project maintained by <a href="https://github.com/wlovins">wlovins</a></span>
-          <span class="credits right">Hosted on GitHub Pages &mdash; Theme by <a href="https://twitter.com/michigangraham">mattgraham</a></span>
+          <pre class="ansi-art" aria-label="Wlovins BBS banner"><span class="ansi-cyan"> __        ______   ____  _   _ ___ _   _ ____</span>
+<span class="ansi-cyan"> \ \      / / __ ) / ___|| | | |_ _| \ | / ___|</span>
+<span class="ansi-cyan">  \ \ /\ / /|  _ \ \___ \| | | || ||  \| \___ \</span>
+<span class="ansi-cyan">   \ V  V / | |_) | ___) | |_| || || |\  |___) |</span>
+<span class="ansi-cyan">    \_/\_/  |____/ |____/ \___/|___|_| \_|____/</span>
+<span class="ansi-amber">+----------------------------------------------------+</span>
+<span class="ansi-amber">|       J I R A   D A T A   C E N T E R              |</span>
+<span class="ansi-amber">+----------------------------------------------------+</span></pre>
+          <h1>WLOVINS BBS // PLUGIN DIRECTORY</h1>
+          <p class="bbs-subtitle">Vibe-coded tools for self-managed Jira Data Center</p>
+          <div class="bbs-system-line"><span>NODE: ONLINE</span><span>ANSI: ENABLED</span><span>AI-ASSISTED DEVELOPMENT</span></div>
         </div>
 
         <div class="intro">
-          <h2>Practical plugins, developed with AI</h2>
-          <p>I use vibe coding and AI-assisted development to turn repetitive Jira administration and reporting work into focused, maintainable Data Center plugins.</p>
+          <h2><span class="prompt">&gt;</span> ABOUT THIS BOARD</h2>
+          <p>Small tools for real Jira administration, operations, reporting, and testing needs. Built iteratively with hands-on Jira experience and AI assistance.</p>
         </div>
 
-        <div class="plugin-grid" aria-label="Jira plugin projects">
+        <div class="platform-warning" role="note">
+          <strong>PLATFORM NOTICE:</strong> These plugins are for <strong>Jira Data Center only</strong>. They are <strong>not compatible with Jira Cloud / Atlassian Cloud</strong>.
+        </div>
+
+        <h2 class="directory-heading"><span class="prompt">&gt;</span> FEATURED PROJECTS</h2>
+        <div class="plugin-grid" aria-label="Jira Data Center plugin projects">
           <article class="plugin-card">
-            <span class="plugin-label">Operations &amp; scheduling</span>
+            <span class="plugin-label">01 / Operations &amp; scheduling</span>
             <h3>Queue Rota for Jira</h3>
             <p>A shared queue-duty rotation for Jira projects, with calendar and wallboard views, coverage reports, holiday sets, named queues, shift windows, backups, and 90-day what-if simulations.</p>
-            <div class="plugin-tags"><span>Jira Data Center</span><span>Java</span><span>Rotation</span></div>
+            <div class="plugin-tags"><span>JIRA DATA CENTER ONLY</span><span>JAVA</span><span>ROTATION</span></div>
           </article>
 
           <article class="plugin-card">
-            <span class="plugin-label">Administration &amp; cleanup</span>
+            <span class="plugin-label">02 / Administration &amp; cleanup</span>
             <h3>Jira Cleanup &amp; Migration Toolkit</h3>
             <p>A configuration toolkit for finding Jira drift and unnecessary configuration, reviewing fields and workflows, preserving values, and planning safe cleanup and migration work.</p>
-            <div class="plugin-tags"><span>Jira Data Center</span><span>Java</span><span>Migration</span></div>
+            <div class="plugin-tags"><span>JIRA DATA CENTER ONLY</span><span>JAVA</span><span>MIGRATION</span></div>
           </article>
 
           <article class="plugin-card">
-            <span class="plugin-label">Reporting &amp; delivery</span>
+            <span class="plugin-label">03 / Reporting &amp; delivery</span>
             <h3>Dashboard Toolkit for Jira</h3>
             <p>Capture dashboards and deliver polished reports as HTML, Excel, PowerPoint, or email, with scheduled subscriptions, quality gates, report approvals, and dashboard configuration inspection.</p>
-            <div class="plugin-tags"><span>Jira Data Center</span><span>Reporting</span><span>Automation</span></div>
+            <div class="plugin-tags"><span>JIRA DATA CENTER ONLY</span><span>REPORTING</span><span>AUTOMATION</span></div>
           </article>
 
           <article class="plugin-card">
-            <span class="plugin-label">Testing &amp; demonstrations</span>
+            <span class="plugin-label">04 / Testing &amp; demonstrations</span>
             <h3>Jira Fixture Lab</h3>
             <p>A development-only plugin for creating controlled Jira fixtures and safely demonstrating copy, cleanup, workflow, hierarchy, and configuration scenarios in disposable lab projects.</p>
-            <div class="plugin-tags"><span>Jira Data Center</span><span>DEV ONLY</span><span>Fixtures</span></div>
+            <div class="plugin-tags"><span>JIRA DATA CENTER ONLY</span><span>DEV ONLY</span><span>FIXTURES</span></div>
           </article>
         </div>
 
         <div class="about-ai">
-          <h2>How these are built</h2>
-          <p>These projects combine hands-on Jira expertise with AI-assisted implementation: rapid prototyping, iterative debugging, documentation, test design, and code review. The goal is to reduce the distance between a real Jira workflow problem and a usable plugin.</p>
+          <h2><span class="prompt">&gt;</span> HOW THEY ARE BUILT</h2>
+          <p>AI-assisted prototyping, debugging, documentation, test design, and code review help turn practical Jira problems into useful tools. The work is iterative; AI is part of the toolchain, not a substitute for testing and judgment.</p>
         </div>
+        <div class="bbs-footer">-- END OF LISTING -- <a href="https://github.com/wlovins">SYSOP: WLOVINS</a> -- THANKS FOR CALLING --</div>
       </section>
     </div>
     <!--[if !IE]><script>fixScale(document);</script><![endif]-->
